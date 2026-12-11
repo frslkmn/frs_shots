@@ -121,3 +121,10 @@ footer{background:#354259;color:#ECE5C7;text-align:center;padding:2.5rem 5vw}
 .video-grid{padding:0 5vw 4rem}
 .dots{flex-wrap:wrap}
 .dots button{width:1.5rem}
+
+/* ===== Footer icons ===== */
+footer h3{font-size:1.2rem;margin-bottom:.6rem}
+footer .socials{gap:1rem 2.5rem}
+footer .socials a{display:flex;align-items:center;gap:.5rem;text-decoration:none}
+footer .socials i{font-size:1.5rem;color:#C2DED1}
+footer .socials a:hover span{text-decoration:underline}

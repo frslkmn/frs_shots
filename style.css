@@ -121,9 +121,3 @@ footer{background:#354259;color:#ECE5C7;text-align:center;padding:2.5rem 5vw}
 .video-grid{padding:0 5vw 4rem}
 .dots{flex-wrap:wrap}
 .dots button{width:1.5rem}
-
-/* ===== WhatsApp form ===== */
-.enquiry{display:grid;gap:.8rem;max-width:30rem;margin:0 auto 2rem;text-align:left}
-.enquiry label{display:grid;gap:.2rem}
-.enquiry :is(input,select,textarea){font:inherit;width:100%;padding:.5rem;border:1px solid #CDC2AE;background:#FAF8EF;color:#354259;color-scheme:light}
-.enquiry .button{background:#C2DED1;color:#354259;cursor:pointer}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>frs_shots | Photography and videography</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#home"></a>
+  <button class="toggle" aria-expanded="false">Menu</button>
+  <nav>
+    <a href="#home" aria-current="page">Home</a>
+    <a href="#photography">Photography</a>
+    <a href="#" data-soon="Videography comes after the photography pages.">Videography</a>
+    <a href="#" data-soon="The About page is a later step.">About</a>
+    <a href="#" data-soon="The Contact page is a later step.">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div id="home-view">
+  <div class="hero" id="home">
+    <div id="slides"></div>
+    <div class="hero-text"><h1></h1><div class="dots"></div></div>
+  </div>
+
+  <section id="photography">
+    <h2>Collections</h2>
+    <p class="intro">Convocation photos. Choose a collection to see the full set.</p>
+    <div class="filters"></div>
+    <div class="grid"></div>
+  </section>
+
+  <section class="band">
+    <h2>Have a date in mind?</h2>
+    <p class="intro">Tell me about your day or project and I will reply with availability.</p>
+  </section>
+  </div>
+
+  <div id="gallery" hidden>
+    <div class="hero">
+      <div class="bg"></div>
+      <div class="hero-text"><h2></h2><p></p><button class="view">View gallery</button></div>
+    </div>
+    <div class="bar" id="grid-top"><a href="#photography">Back to collections</a><span></span>
+      <div class="tools"><button id="only" aria-pressed="false"></button><button id="all">Download all</button><button id="share">Share</button></div></div>
+    <p class="empty" hidden>No favourites yet. Tap a heart on a photo to add it.</p>
+    <div class="photos"></div>
+  </div>
+</main>
+
+<dialog aria-label="Photo viewer">
+  <div id="stage"></div>
+  <button id="close">Close</button>
+  <button id="fav"></button>
+  <button id="save">Download</button>
+  <button id="prev">Previous</button>
+  <span id="count"></span>
+  <button id="next">Next</button>
+</dialog>
+
+<footer></footer>
+<div class="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>

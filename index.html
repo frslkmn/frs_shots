@@ -16,8 +16,8 @@
     <a href="#home" aria-current="page">Home</a>
     <a href="#photography">Photography</a>
     <a href="#" data-soon="Videography comes after the photography pages.">Videography</a>
-    <a href="#" data-soon="The About page is a later step.">About</a>
-    <a href="#" data-soon="The Contact page is a later step.">Contact</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -38,6 +38,7 @@
   <section class="band">
     <h2>Have a date in mind?</h2>
     <p class="intro">Tell me about your day or project and I will reply with availability.</p>
+    <a class="button" href="#contact">Contact me</a>
   </section>
   </div>
 
@@ -49,6 +50,29 @@
     <div class="bar" id="grid-top"><a href="#photography">Back to collections</a><span></span></div>
     <div class="photos"></div>
   </div>
+
+  <section id="about" hidden>
+    <div class="about-grid">
+      <img alt="Faris Lukman of frs_shots">
+      <div>
+        <h2>Hi, I’m Faris</h2>
+        <p>I’m Faris Lukman, the person behind frs_shots, based at IIUM, KL. I shoot corporate events and convocations, and I’m open to other photo and video work too, such as special events and photoshoots.</p>
+        <p>It started when I joined multimedia committees, especially for Ta’aruf Week at IIUM. As I kept improving, friends became my first clients, and then their relatives did too.</p>
+        <p>Have something coming up? I’d love to hear about it.</p>
+        <a class="button" href="#contact">Contact me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" hidden>
+    <h2>Get in touch</h2>
+    <p class="intro">Send me a message about your event on any of these.</p>
+    <ul class="socials">
+      <li><h3>Instagram</h3><a href="https://www.instagram.com/frs_shots" target="_blank" rel="noopener">@frs_shots</a></li>
+      <li><h3>Threads</h3><a href="https://www.threads.com/@frs_shots" target="_blank" rel="noopener">@frs_shots</a></li>
+      <li><h3>TikTok</h3><a href="https://www.tiktok.com/@frs.lkmn" target="_blank" rel="noopener">@frs.lkmn</a></li>
+    </ul>
+  </section>
 </main>
 
 <dialog aria-label="Photo viewer">
@@ -63,5 +87,7 @@
 <div class="toast" role="status"></div>
 
 <script src="script.js"></script>
+<script src="contact.js"></script>
+<script src="about.js"></script>
 </body>
 </html>

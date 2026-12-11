@@ -15,31 +15,24 @@
   <nav>
     <a href="#home" aria-current="page">Home</a>
     <a href="#photography">Photography</a>
-    <a href="#" data-soon="Videography comes after the photography pages.">Videography</a>
+    <a href="#videography">Videography</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main>
-  <div id="home-view">
-  <div class="hero" id="home">
-    <div id="slides"></div>
-    <div class="hero-text"><h1></h1><div class="dots"></div></div>
-  </div>
-
-  <section id="photography">
-    <h2>Collections</h2>
-    <p class="intro">Convocation and corporate event photos. Choose a collection to see the full set.</p>
-    <div class="filters"></div>
-    <div class="grid"></div>
-  </section>
-
-  <section class="band">
-    <h2>Have a date in mind?</h2>
-    <p class="intro">Tell me about your day or project and I will reply with availability.</p>
-    <a class="button" href="#contact">Contact me</a>
-  </section>
+  <div id="list">
+    <div class="hero" id="home">
+      <div id="slides"></div>
+      <div class="hero-text"><h1></h1><div class="dots"></div></div>
+    </div>
+    <section>
+      <h2>Collections</h2>
+      <p class="intro"></p>
+      <div class="filters"></div>
+      <div class="grid"></div>
+    </section>
   </div>
 
   <div id="gallery" hidden>
@@ -47,8 +40,9 @@
       <div class="bg"></div>
       <div class="hero-text"><h2></h2><p></p><button class="view">View gallery</button></div>
     </div>
-    <div class="bar" id="grid-top"><a href="#photography">Back to collections</a><span></span></div>
+    <div class="bar" id="grid-top"><a class="back">Back to collections</a><span></span></div>
     <div class="photos"></div>
+    <div class="video-grid"></div>
   </div>
 
   <section id="about" hidden>
@@ -63,16 +57,6 @@
       </div>
     </div>
   </section>
-
-  <section id="contact" hidden>
-    <h2>Get in touch</h2>
-    <p class="intro">Send me a message about your event on any of these.</p>
-    <ul class="socials">
-      <li><h3>Instagram</h3><a href="https://www.instagram.com/frs_shots" target="_blank" rel="noopener">@frs_shots</a></li>
-      <li><h3>Threads</h3><a href="https://www.threads.com/@frs_shots" target="_blank" rel="noopener">@frs_shots</a></li>
-      <li><h3>TikTok</h3><a href="https://www.tiktok.com/@frs.lkmn" target="_blank" rel="noopener">@frs.lkmn</a></li>
-    </ul>
-  </section>
 </main>
 
 <dialog aria-label="Photo viewer">
@@ -83,11 +67,19 @@
   <button id="next">Next</button>
 </dialog>
 
-<footer></footer>
-<div class="toast" role="status"></div>
+<footer id="contact">
+  <h2>Have an occasion in mind?</h2>
+  <p class="intro">Send me a message about your event, or explore more of my work on any of these.</p>
+  <ul class="socials">
+      <li><h3>WhatsApp</h3><a href="https://wa.me/frs.lkmn?text=Hi%20frs_shots%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener">@frs.lkmn</a></li>
+      <li><h3>Instagram</h3><a href="https://www.instagram.com/frs_shots" target="_blank" rel="noopener">@frs_shots</a></li>
+      <li><h3>Threads</h3><a href="https://www.threads.com/@frs_shots" target="_blank" rel="noopener">@frs_shots</a></li>
+      <li><h3>TikTok</h3><a href="https://www.tiktok.com/@frs.lkmn" target="_blank" rel="noopener">@frs.lkmn</a></li>
+    </ul>
+  <p class="copy"></p>
+</footer>
 
+<script src="data.js"></script>
 <script src="script.js"></script>
-<script src="contact.js"></script>
-<script src="about.js"></script>
 </body>
 </html>

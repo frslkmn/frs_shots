@@ -83,9 +83,8 @@ footer{background:#354259;color:#ECE5C7;text-align:center;padding:2.5rem 5vw}
 .toast.show{opacity:1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* ===== Contact ===== */
-#contact{padding-top:8rem}
-.socials{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:2rem 4rem;text-align:center}
+/* ===== Contact (footer) ===== */
+.socials{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem 4rem;margin-bottom:2rem}
 .socials a{text-decoration:underline}
 .button{display:inline-block;background:#354259;color:#fff;border:1px solid var(--taupe);padding:.7rem 1.6rem;font-family:var(--head)}
 
@@ -95,3 +94,36 @@ footer{background:#354259;color:#ECE5C7;text-align:center;padding:2.5rem 5vw}
 .about-grid img{width:100%;max-height:80vh;object-fit:cover}
 .about-grid h2{text-align:left}
 .about-grid p{margin:1rem 0}
+
+/* ===== Phones held upright: landscape covers ===== */
+@media (max-width:720px) and (orientation:portrait){
+  header{background:#354259}
+  .hero{height:auto;min-height:0;aspect-ratio:3/2;margin-top:calc(4.4rem + env(safe-area-inset-top,0px))}
+  .hero-text{bottom:.8rem}
+  h1{font-size:2.6rem}
+  /* gallery cover: picture first, title underneath so nothing overlaps */
+  #gallery .hero{aspect-ratio:auto;background:#354259}
+  #gallery .hero::after{display:none}
+  #gallery .hero .bg{position:relative;aspect-ratio:3/2}
+  #gallery .hero-text{position:static;padding:1.2rem 5vw;gap:.5rem}
+  #gallery h2{font-size:2rem}
+}
+
+/* ===== Videography ===== */
+.video-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem}
+.video-card{width:min(100%,320px);text-align:center}
+.video-card video{display:block;width:100%;aspect-ratio:4/5;background:#161c29;object-fit:contain}
+.video-card .watch{display:grid;place-items:center;aspect-ratio:4/5;background:#354259;color:#ECE5C7;font-family:var(--head);font-size:1.2rem}
+
+/* ===== Shared covers ===== */
+.slide,.cover span,.hero .bg{background-color:#354259;background-repeat:no-repeat}
+.tall{background-size:contain!important}
+.video-grid{padding:0 5vw 4rem}
+.dots{flex-wrap:wrap}
+.dots button{width:1.5rem}
+
+/* ===== WhatsApp form ===== */
+.enquiry{display:grid;gap:.8rem;max-width:30rem;margin:0 auto 2rem;text-align:left}
+.enquiry label{display:grid;gap:.2rem}
+.enquiry :is(input,select,textarea){font:inherit;width:100%;padding:.5rem;border:1px solid #CDC2AE;background:#FAF8EF;color:#354259;color-scheme:light}
+.enquiry .button{background:#C2DED1;color:#354259;cursor:pointer}
